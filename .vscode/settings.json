@@ -1,0 +1,14 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "student_management_system",
+      "database": "student_management",
+      "username": "postgres",
+      "password": "12345"
+    }
+  ]
+}
